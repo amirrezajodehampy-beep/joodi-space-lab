@@ -39,3 +39,9 @@ Learn. Build. Explore. Repeat.
 ---
 
 *Every expert was once a beginner. This is where my journey begins.*
+
+![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Active-181717?style=for-the-badge&logo=github)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-Explorer-8A2BE2?style=for-the-badge)
+![Space](https://img.shields.io/badge/Space-Explorer-000000?style=for-the-badge&logo=spacex)
+
