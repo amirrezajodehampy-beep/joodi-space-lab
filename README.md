@@ -1,3 +1,8 @@
+
+![Amir Joodi - Space Explorer](./amir-joodi-banner.png)
+
+---
+
 # 🚀 Hello, World! I'm Amirreza Joodi
 
 ### Aspiring AI & Aerospace Engineer | Space Explorer 🪐
